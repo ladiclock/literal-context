@@ -1,0 +1,46 @@
+{
+    "scopeName": "inline.multi.injections",
+    "injectionSelector": "L:string.template, L:string.quoted",
+    "patterns": [
+        {
+            "begin": "(<!--\\s*region\\s+(?:xhtml|html)\\s*-->)",
+            "beginCaptures": { "1": { "name": "comment.block.html" } },
+            "end": "(<!--\\s*endregion\\s+(?:xhtml|html)\\s*-->)",
+            "endCaptures": { "1": { "name": "comment.block.html" } },
+            "contentName": "text.html.basic",
+            "patterns": [{ "include": "text.html.basic" }]
+        },
+        {
+            "begin": "(/\\*\\s*region\\s+(?:css)\\s*\\*/)",
+            "beginCaptures": { "1": { "name": "comment.block.css" } },
+            "end": "(/\\*\\s*endregion\\s+(?:css)\\s*\\*/)",
+            "endCaptures": { "1": { "name": "comment.block.css" } },
+            "contentName": "source.css",
+            "patterns": [{ "include": "source.css" }]
+        },
+        {
+            "begin": "(/\\*\\s*region\\s+(?:javascript|jsx|mjs|cjs|js)\\s*\\*/|//\\s*region\\s+(?:javascript|jsx|mjs|cjs|js)(?![\\w+#-]))",
+            "beginCaptures": { "1": { "name": "comment.block.js" } },
+            "end": "(/\\*\\s*endregion\\s+(?:javascript|jsx|mjs|cjs|js)\\s*\\*/|//\\s*endregion\\s+(?:javascript|jsx|mjs|cjs|js)(?![\\w+#-]))",
+            "endCaptures": { "1": { "name": "comment.block.js" } },
+            "contentName": "source.js",
+            "patterns": [{ "include": "source.js" }]
+        },
+        {
+            "begin": "(/\\*\\s*region\\s+(?:postgresql|postgres|pgsql|tsql|sql)\\s*\\*/|--\\s*region\\s+(?:postgresql|postgres|pgsql|tsql|sql)(?![\\w+#-]))",
+            "beginCaptures": { "1": { "name": "comment.block.sql" } },
+            "end": "(/\\*\\s*endregion\\s+(?:postgresql|postgres|pgsql|tsql|sql)\\s*\\*/|--\\s*endregion\\s+(?:postgresql|postgres|pgsql|tsql|sql)(?![\\w+#-]))",
+            "endCaptures": { "1": { "name": "comment.block.sql" } },
+            "contentName": "source.sql",
+            "patterns": [{ "include": "source.sql" }]
+        },
+        {
+            "begin": "(#\\s*region\\s+(?:ipython|python|gyp|py)(?![\\w+#-]))",
+            "beginCaptures": { "1": { "name": "comment.line.python" } },
+            "end": "(#\\s*endregion\\s+(?:ipython|python|gyp|py)(?![\\w+#-]))",
+            "endCaptures": { "1": { "name": "comment.line.python" } },
+            "contentName": "source.python",
+            "patterns": [{ "include": "source.python" }]
+        }
+    ]
+}

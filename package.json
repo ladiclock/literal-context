@@ -1,0 +1,69 @@
+{
+    "name": "literal-context",
+    "displayName": "Literal Context",
+    "description": "Syntax highlighting for HTML, CSS, JS, Python, and SQL, inside string literals.",
+    "version": "1.0.0",
+    "publisher": "ladiclock",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ladiclock/literal-context"
+    },
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "keywords": [
+        "highlight",
+        "string",
+        "template literal",
+        "injection",
+        "embedded"
+    ],
+    "contributes": {
+        "grammars": [
+            {
+                "path": "./syntaxes/injections.json",
+                "scopeName": "inline.multi.injections",
+                "injectTo": [
+                    "source.ts",
+                    "source.tsx",
+                    "source.js",
+                    "source.js.jsx",
+                    "source.python"
+                ],
+                "embeddedLanguages": {
+                    "text.html.basic": "html",
+                    "source.css": "css",
+                    "source.js": "javascript",
+                    "source.python": "python",
+                    "source.sql": "sql"
+                }
+            }
+        ],
+        "snippets": [
+            {
+                "language": "javascript",
+                "path": "./snippets/literal-context.code-snippets"
+            },
+            {
+                "language": "javascriptreact",
+                "path": "./snippets/literal-context.code-snippets"
+            },
+            {
+                "language": "typescript",
+                "path": "./snippets/literal-context.code-snippets"
+            },
+            {
+                "language": "typescriptreact",
+                "path": "./snippets/literal-context.code-snippets"
+            },
+            {
+                "language": "python",
+                "path": "./snippets/literal-context.code-snippets"
+            }
+        ]
+    }
+}
