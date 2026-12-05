@@ -4,6 +4,21 @@ Syntax highlighting for HTML, CSS, JavaScript, Python and SQL inside string lite
 
 Wrap the code in a string with a pair of marker comments, and the extension highlights it as the language you named.
 
+> [!NOTE]
+> ### About the VS Code Marketplace
+>
+> I spent a considerable amount of time trying to publish this extension to the official VS Code Marketplace, but eventually gave up.
+>
+> Not because of the extension itself, but because dealing with Microsoft's account registration, Azure DevOps, authentication, and publishing procedures turned out to be a project of its own. After several attempts, I decided my time was better spent building things rather than fighting Microsoft's bureaucracy.
+>
+> So, for now, Literal Context is available here on GitHub.
+>
+> This project is released under the **MIT License**. You're free to use, modify, fork, and redistribute it under the terms of that license.
+>
+> If you'd like to publish this extension on the VS Code Marketplace under your own publisher name, you're absolutely welcome to do so. I have no problem with that whatsoever. In fact, I'd appreciate it!
+>
+> At least someone would get it published!
+
 ```js
 const page = `<!-- region html -->
 <div class="card">
